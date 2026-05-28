@@ -133,7 +133,7 @@ if ($httpCode === 200) {
 
     echo "</table>";
 
-
+    // Acordeón de auditoría
     echo "<br><details>";
     echo "<summary style='cursor: pointer; color: #0077c5; font-weight: bold;'>Ver JSON Completo</summary>";
     echo "<pre style='background-color: #282c34; color: #abb2bf; padding: 15px; border-radius: 5px; overflow-x: auto; font-family: monospace;'>";
